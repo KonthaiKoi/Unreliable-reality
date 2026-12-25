@@ -17,7 +17,16 @@ jobs:
             .build-input/part-05.bin \
             .build-input/part-06.bin \
             .build-input/part-07.bin \
-            .build-input/part-08.bin \
+            .build-input/part-08a.bin \
+            .build-input/part-08b.bin \
+            .build-input/part-08c.bin \
+            .build-input/part-08d.bin \
+            .build-input/part-08e.bin \
+            .build-input/part-08f.bin \
+            .build-input/part-08g.bin \
+            .build-input/part-08h.bin \
+            .build-input/part-08i.bin \
+            .build-input/part-08j.bin \
             .build-input/part-09.bin \
             .build-input/part-10.bin \
             .build-input/part-11.bin \
