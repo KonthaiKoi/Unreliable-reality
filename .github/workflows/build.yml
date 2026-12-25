@@ -1,2 +1,24 @@
-# Unreliable-reality
-Forge 1.20.1
+name: Build mod jar
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # Lets you upload just the project zip to the repository (easy on a phone).
+      - name: Unzip project if only the zip was uploaded
+        run: |
+          if [ ! -f build.gradle ]; then unzip -o ./*.zip; fi
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.8'
+      - run: gradle build --no-daemon --stacktrace
+      - uses: actions/upload-artifact@v4
+        with:
+          name: unreliable-reality-jar
+          path: build/libs/*.jar
+          if-no-files-found: error
