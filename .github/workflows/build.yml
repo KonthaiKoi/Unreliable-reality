@@ -1,6 +1,6 @@
 name: Build mod jar
 run-name: Build verified upload
-on: [push, workflow_dispatch]
+on: [push, pull_request, workflow_dispatch]
 jobs:
   build:
     runs-on: ubuntu-latest
