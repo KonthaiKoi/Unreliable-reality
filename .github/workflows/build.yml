@@ -1,4 +1,5 @@
 name: Build mod jar
+run-name: Build verified upload
 on: [push, workflow_dispatch]
 jobs:
   build:
